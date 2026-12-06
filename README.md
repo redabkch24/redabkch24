@@ -11,8 +11,9 @@ I enjoy solving technical problems, experimenting with new technologies, and tur
 ## 🚀 About Me
 
 - 🎓 Engineering Degree in Data Engineering – ENSA Al Hoceima.
-- 💼 Former Data & AI Intern at **Oracle**.
-- 🧠 Interested in Data Engineering, Machine Learning, AI Agents, and LLM applications.
+- 💼 Former Data & AI Intern at **Oracle Research and Development Center**.
+- 💼 Former GenAI & AI Intern at **3D Smart Factory**.
+- 🧠 Interested in Data Engineering, Data science, Machine Learning, AI Agents, and LLM applications.
 - 🔍 Experienced in building data pipelines, developing ML models, and experimenting with RAG-based applications.
 - 🌱 Currently deepening my knowledge of MLOps, LLMOps, and AI agent evaluation.
 
@@ -61,17 +62,20 @@ A Generative AI application that transforms natural-language descriptions into U
 
 [🔗 View Repository](https://github.com/redabkch24/GenAI_Project_Design_-_development_of_a_pipeline_for_the_automatic_generation_of_UML_diagrams)
 
-### 3. Laptop Price Prediction & eBay Recommendation
-A machine learning project combining web scraping, price prediction, and product recommendation to help users discover suitable laptops.
-
-**Technologies:** Python, BeautifulSoup, Selenium, Pandas, Scikit-learn, XGBoost, Flask.
-
-[🔗 View Repository](https://github.com/redabkch24/ML_Project_Laptop_price_prediction_and_eBay_laptop_suggestions_from_data_scraping_to_deployment)
-
-### 4. Azure Data Engineering – Medallion Architecture
+### 3. Azure Data Engineering – Medallion Architecture
 A cloud-based data engineering project focused on building an ETL workflow using a Medallion Architecture approach, with data ingestion, transformation, and analytics.
 
 **Technologies:** Azure Data Factory, Azure Databricks, Azure SQL, Azure Blob Storage, Power BI.
+
+### 4. Telecom CDR – Real-Time Streaming & Batch Processing
+
+An end-to-end data engineering pipeline for processing telecom Call Detail Records (CDRs) and SMS data. The project combines real-time ingestion and validation with batch processing for rating and billing, followed by analytical visualization.
+
+**Technologies:** Python, Apache Kafka, Apache Spark Streaming, PySpark, SQL Server, Power BI, DAX.
+
+[🔗 View Repository](https://github.com/redabkch24/Big_Data_Project_Telecom_Pipeline_Data_Generation_Mediation_Streaming_Rating_Billing_Visualization)
+
+These are just a few highlights of my work. Feel free to explore my [GitHub repositories](https://github.com/redabkch24?tab=repositories) to discover more of my projects, experiments, and technical work across Data Engineering, Data Science, Machine Learning, and Generative AI.
 
 ---
 
@@ -94,11 +98,11 @@ Worked on a natural-language-to-UML generation solution using LLMs and RAG.
 
 ## 📜 Certifications & Learning
 
-- Oracle Cloud Infrastructure AI Foundations Associate
+- Oracle - Oracle Cloud Infrastructure AI Foundations Associate
 - IBM – Build AI Agents using MCP
 - IBM – Build RAG Applications
 - IBM – Fundamentals of Building AI Agents
-- Python for Data Science – Saylor Academy
+- Saylor Academy - Python for Data Science
 - Google Cloud – Data Engineering, Big Data & Machine Learning
 
 ---
